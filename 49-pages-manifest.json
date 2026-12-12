@@ -1,0 +1,83 @@
+{
+ "hafs": [
+  {
+   "f": "35-mushaf-hafs-1.zip",
+   "from": 1,
+   "to": 100
+  },
+  {
+   "f": "43-mushaf-hafs-2.zip",
+   "from": 101,
+   "to": 200
+  },
+  {
+   "f": "44-mushaf-hafs-3.zip",
+   "from": 201,
+   "to": 300
+  },
+  {
+   "f": "45-mushaf-hafs-4.zip",
+   "from": 301,
+   "to": 400
+  },
+  {
+   "f": "46-mushaf-hafs-5.zip",
+   "from": 401,
+   "to": 500
+  },
+  {
+   "f": "47-mushaf-hafs-6.zip",
+   "from": 501,
+   "to": 600
+  },
+  {
+   "f": "48-mushaf-hafs-7.zip",
+   "from": 601,
+   "to": 604
+  }
+ ],
+ "warsh": [
+  {
+   "f": "36-mushaf-warsh-1.zip",
+   "from": 1,
+   "to": 200
+  },
+  {
+   "f": "37-mushaf-warsh-2.zip",
+   "from": 201,
+   "to": 400
+  },
+  {
+   "f": "38-mushaf-warsh-3.zip",
+   "from": 401,
+   "to": 600
+  },
+  {
+   "f": "34-mushaf-warsh-4.zip",
+   "from": 601,
+   "to": 604
+  }
+ ],
+ "douri": [
+  {
+   "f": "39-mushaf-douri-1.zip",
+   "from": 1,
+   "to": 200
+  },
+  {
+   "f": "40-mushaf-douri-2.zip",
+   "from": 201,
+   "to": 400
+  },
+  {
+   "f": "41-mushaf-douri-3.zip",
+   "from": 401,
+   "to": 600
+  },
+  {
+   "f": "42-mushaf-douri-4.zip",
+   "from": 601,
+   "to": 604
+  }
+ ]
+}
